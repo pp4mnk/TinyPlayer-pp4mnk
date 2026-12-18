@@ -8,7 +8,7 @@
 
 ### Overview
 
-TinyPlayer is a minimalist graphical player for local audio files, designed primarily for F96CE_XFCE_FUSILLI, Puppy Linux and EasyOS. It combines a Python/GTK3 interface with realgraybox's TinyPlay 1.0.1 static x86 engine and optional mpv integration. Version 2.2 is a beta focused on simplicity, portability and interactive playback navigation.
+TinyPlayer is a minimalist graphical player for local audio files, designed primarily for F96CE_XFCE_FUSILLI and  Puppy Linux . It combines a Python/GTK3 interface with realgraybox's TinyPlay 1.0.1 static x86 engine and optional mpv integration. Version 2.2 is a beta focused on simplicity, portability and interactive playback navigation.
 
 The PET package is approximately 137 KiB (140,178 bytes), including the original engine, interface and documentation, but excluding system dependencies. No Internet connection is required for local playback.
 
